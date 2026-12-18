@@ -2,10 +2,6 @@ package sorting;
 
 public class Merge {
 
-	public static void main(String[] args) {
-	
-	
-	}
 	public static int[] merge(int[] left, int[] right) {
 		int [] result=new int[left.length +right.length];
 		int i=0,j=0,k=0;
