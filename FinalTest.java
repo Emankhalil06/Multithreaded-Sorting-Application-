@@ -12,6 +12,7 @@ public class FinalTest {
             "7",                   // Single element
             "",                    // Empty input
             "10, abc, 5"           // Invalid input (letters)
+             "5, 2, 5, 1, 2"  // Duplicate numbers
         };
 
         for (int i = 0; i < testInputs.length; i++) {
