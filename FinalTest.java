@@ -11,7 +11,7 @@ public class FinalTest {
             "-5, 0, 12, -1, 4",    // Negative numbers and zero
             "7",                   // Single element
             "",                    // Empty input
-            "10, abc, 5"           // Invalid input (letters)
+            "10, abc, 5" ,          // Invalid input (letters)
              "5, 2, 5, 1, 2"  // Duplicate numbers
         };
 
